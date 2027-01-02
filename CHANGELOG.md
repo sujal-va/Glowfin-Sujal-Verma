@@ -9,6 +9,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Changes waiting for the next release are in [`changelog.d/`](changelog.d/).
 
+## [0.3.3]
+
+### Added
+
+- Check a pull request description against its committed changes with `glowfin check-pr` or the Action's `check-pr` input. ([#24](https://github.com/sujal-va/Glowfin-Sujal-Verma/issues/24))
+
+### Fixed
+
+- When "Answer again" fails, the previous saved answer stays visible with the error. A failed retry no longer attaches its error to a different answer or overwrites a newer retry. ([#210](https://github.com/sujal-va/Glowfin-Sujal-Verma/issues/210))
+
 ## [0.3.2]
 
 ### Added
@@ -880,7 +890,8 @@ still read when the new names are absent.
   Observatory web UI (streaming chat, grounding ring, drift report).
 - CI/CD workflows, multi-stage Docker build, documentation, and an evaluation harness.
 
-[Unreleased]: https://github.com/glowfin-dev/Glowfin/compare/v0.3.2...HEAD
+[Unreleased]: https://github.com/sujal-va/Glowfin-Sujal-Verma/compare/v0.3.3...HEAD
+[0.3.3]: https://github.com/sujal-va/Glowfin-Sujal-Verma/compare/v0.3.2...v0.3.3
 [0.3.2]: https://github.com/glowfin-dev/Glowfin/compare/v0.3.2rc1...v0.3.2
 [0.3.2rc1]: https://github.com/glowfin-dev/Glowfin/compare/v0.3.1...v0.3.2rc1
 [0.3.1]: https://github.com/glowfin-dev/Glowfin/compare/v0.3.1rc1...v0.3.1
